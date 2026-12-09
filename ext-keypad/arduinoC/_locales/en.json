@@ -1,0 +1,6 @@
+{
+    "keypad.setKeyPad3|block": "set 3x4 keypad rows [R1] [R2] [R3] [R4] cols [C1] [C2] [C3] (pin no.)",
+    "keypad.setKeyPad4|block": "set 4x4 keypad rows [R1] [R2] [R3] [R4] cols [C1] [C2] [C3] [C4] (pin no.)",
+    "keypad.getKeyString|block": "read keypad key",
+    "keypad.keyPressed|block": "any key pressed?"
+}

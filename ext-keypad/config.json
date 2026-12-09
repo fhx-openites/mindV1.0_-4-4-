@@ -1,0 +1,25 @@
+{
+    "name": {
+        "zh-cn": "矩阵键盘(3×4 / 4×4)",
+        "en": "Matrix Keypad (3x4 / 4x4)"
+    },
+    "description": {
+        "zh-cn": "micro:bit 驱动 3×4 或 4×4 薄膜矩阵键盘，读取按下的按键字符",
+        "en": "Read keys from a 3x4 or 4x4 matrix membrane keypad on micro:bit"
+    },
+    "author": "doubao",
+    "email": "doubao@example.com",
+    "license": "MIT",
+    "isBoard": false,
+    "id": "keypad",
+    "platform": ["win", "mac", "web"],
+    "version": "0.0.1",
+    "asset": {
+        "arduinoC": {
+            "dir": "arduinoC/",
+            "version": "0.0.1",
+            "board": ["microbit"],
+            "main": "main.ts"
+        }
+    }
+}
